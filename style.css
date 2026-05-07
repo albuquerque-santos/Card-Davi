@@ -1,0 +1,65 @@
+ body {
+      font-family: Arial, sans-serif;
+      background-color: #f2f2f2;
+    }
+
+    .card {
+      width: 200px;
+      background-color: rgb(245, 151, 11);
+      padding: 15px;
+      margin: 50px auto;
+      border-radius: 10px;
+      text-align: center;
+      box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+
+    .imagem {
+      background-color: url(led.jpg);
+      height: 120px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .imagem {
+      background-color: url();
+      height: 120px;
+      border-radius: 8px;
+      margin-bottom: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .nome {
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 5px;
+    }
+
+    .descricao {
+      font-size: 14px;
+      color: gray;
+      margin-bottom: 10px;
+    }
+
+    .preco {
+      font-size: 16px;
+      color: green;
+      margin-bottom: 10px;
+    }
+
+    .botao {
+      background-color: blue;
+      color: white;
+      padding: 8px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .botao:hover {
+      background-color: darkblue;
+    }
+
